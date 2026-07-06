@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Conky Clock (Catppuccin)
+Exec=conky -c /home/nekojidev/.config/conky/catppuccin-clock.conf
+Icon=utilities-system-monitor
+Comment=Catppuccin Mocha clock overlay
+X-KDE-autostart-after=panel
+Hidden=false
